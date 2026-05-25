@@ -42,7 +42,7 @@ Thumbs.db
 
 # Other documentation
 *.md
-!README.md (keep the README)
+!README.md
 *.docx
 *.pdf
 *.pptx
